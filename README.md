@@ -28,9 +28,9 @@ Kubernetes changes often. Check the [official releases page](https://kubernetes.
 
 **Piyush**, software developer
 
-- LinkedIn: YOUR_LINKEDIN_URL
-- GitHub: YOUR_GITHUB_URL
-- Portfolio: YOUR_PORTFOLIO_URL
+- LinkedIn: https://www.linkedin.com/in/piyushsingh02
+- GitHub: https://github.com/piyushsingh022002
+- Portfolio: portfoliopiyushsingh.vercel.app
 
 Found a mistake? Please open an issue.
 
