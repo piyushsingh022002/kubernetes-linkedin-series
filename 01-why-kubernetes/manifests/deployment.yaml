@@ -1,0 +1,41 @@
+# Desired state: three copies of a sample ASP.NET Core app.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: my-api
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: my-api
+  template:
+    metadata:
+      labels:
+        app: my-api
+    spec:
+      containers:
+        - name: my-api
+          # Microsoft's public sample. Replace it with your own image and tag.
+          image: mcr.microsoft.com/dotnet/samples:aspnetapp-10.0
+          ports:
+            - name: http
+              containerPort: 8080
+          # Fails: the Pod stops receiving traffic, but is not restarted.
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+            periodSeconds: 5
+          # Fails repeatedly: the kubelet restarts the container.
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+            initialDelaySeconds: 10
+            periodSeconds: 10
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              memory: 256Mi
