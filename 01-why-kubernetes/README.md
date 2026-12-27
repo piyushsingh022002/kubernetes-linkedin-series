@@ -312,7 +312,7 @@ All links were checked on 27 December 2026.
 
 ---
 
-Written by **Piyush** · [LinkedIn](YOUR_LINKEDIN_URL) · [GitHub](YOUR_GITHUB_URL) · [Portfolio](YOUR_PORTFOLIO_URL)
+Written by **Piyush** · [LinkedIn](https://www.linkedin.com/in/piyushsingh02) · [GitHub](https://github.com/piyushsingh022002) · [Portfolio](portfoliopiyushsingh.vercel.app)
 
 [overview]: https://kubernetes.io/docs/concepts/overview/
 [architecture]: https://kubernetes.io/docs/concepts/architecture/
