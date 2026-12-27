@@ -1,5 +1,5 @@
 # Part 01: What problem does Kubernetes actually solve?
-
+https://youtu.be/kThvNltQwAw
 *Notes v1.0.0 · Checked against the Kubernetes v1.38 docs on 27 December 2026 · [All parts](../README.md)*
 
 **Short answer:** once an application runs as many copies on many machines, someone has to keep all of them healthy, reachable and up to date. Kubernetes turns that work into software. You declare the state you want, and controllers keep working to make it real.
